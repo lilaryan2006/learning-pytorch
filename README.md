@@ -13,7 +13,7 @@ My learning path follows the comprehensive [PyTorch for Deep Learning & Machine 
 Here is the breakdown of the concepts and projects I am mastering throughout this course:
 
 - [x] **00. PyTorch Fundamentals** * Tensors, tensor operations, matrix multiplication, and running code on GPUs (`cuda`).
-- [x] **01. PyTorch Workflow** 🚀 *Just Finished!*
+- [x] **01. PyTorch Workflow**
   * Data preparation, building a linear regression model, setting up loss functions & optimizers, and the training/testing loop.
 - [ ] **02. Neural Network Classification**
   * Binary, multi-class classification, non-linearity, and optimizing neural networks.
